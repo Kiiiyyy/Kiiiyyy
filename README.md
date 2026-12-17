@@ -2,8 +2,9 @@
 
 <!-- Animated Typing Header -->
 <a href="https://kiiiyyy.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=95&lines=Hi%2C+I'm+Muhammad+Dzaky+Ramadhani+%F0%9F%91%8B;Frontend+Engineer+%E2%80%A2+Vue+3+%26+Tailwind+CSS;Crafting+Fast%2C+Keyboard-First+Web+Experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=150&lines=Hi%2C+I'm+Muhammad+Dzaky+Ramadhani+%F0%9F%91%8B;Frontend+Engineer+%E2%80%A2+Vue+3+%26+Tailwind+CSS;Crafting+Fast%2C+Keyboard-First+Web+Experiences" alt="Typing SVG" />
 </a>
+
 
 <p>
   <a href="https://kiiiyyy.github.io/" target="_blank">
